@@ -1,85 +1,83 @@
 # 🖼️ Convertify
 
-Современный веб-конвертер файлов с красивым анимированным интерфейсом.
+A modern web file converter with a polished, animated interface.
 
 **URL:** [convertify.uz](https://convertify.uz)  
-**Версия:** 1.0.1
+**Version:** 1.0.1
 
 [![Python](https://img.shields.io/badge/Python-3.8+-blue.svg)](https://python.org)
 [![Flask](https://img.shields.io/badge/Flask-3.0-green.svg)](https://flask.palletsprojects.com)
 [![License](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
-## 🔐 Безопасность
+## 🔐 Privacy and security
 
-**Convertify полностью безопасен:**
+- 📁 **No file storage.** Files are deleted right after conversion.
+- 🔒 **No tracking.** No personal data is collected.
+- 🌐 **Vercel Serverless.** Processing happens in an ephemeral environment.
+- 💻 **Open source.** You can check the code yourself.
 
-- 📁 **Файлы не хранятся** — удаляются сразу после конвертации
-- 🔒 **Никакого отслеживания** — не собираем персональные данные
-- 🌐 **Vercel Serverless** — обработка в ephemeral-среде
-- 💻 **Open Source** — проверьте код сами
+> **How it works:** you upload a file → it is stored temporarily in an isolated serverless environment → converted → sent back to you → **deleted immediately**. There is no persistent storage.
 
-> **Как это работает:** Вы загружаете файл → он временно сохраняется в изолированной serverless-среде → конвертируется → отправляется вам → **немедленно удаляется**. Никакого постоянного хранилища.
-
-[Политика конфиденциальности](https://convertify.uz/privacy)
+[Privacy policy](https://convertify.uz/privacy)
 
 ---
 
-## ✨ Особенности
+## ✨ Features
 
-- 🎨 **Современный UI** — градиенты, анимации, стеклянный эффект
-- 🌓 **Тёмная/светлая тема** — переключатель с сохранением выбора
-- 🎭 **Плавные анимации** — кастомный select с каскадным появлением опций
-- 📱 **Адаптивность** — работает на любых устройствах
-- ☁️ **Drag & Drop** — загрузка файлов перетаскиванием
-- ⚡ **Быстрая конвертация** — обработка на сервере за секунды
-- 🔍 **SEO-оптимизирован** — meta-теги, Schema.org, sitemap
-- 🌐 **Мультиязычность** — русский, английский, узбекский
+- 🎨 **Modern UI** with gradients, animations and a glass effect
+- 🌓 **Dark and light themes**, with the choice remembered
+- 🎭 **Smooth animations**, including a custom select with cascading options
+- 📱 **Responsive** on any device
+- ☁️ **Drag & drop** file upload
+- ⚡ **Fast conversion**, processed on the server in seconds
+- 🔍 **SEO-optimized**: meta tags, Schema.org markup, sitemap
+- 🌐 **Multilingual**: Russian, English and Uzbek
 
 ---
 
-## 🚀 Реализованный функционал
+## 🚀 What's implemented
 
-### Интерфейс
+### Interface
 
-| Компонент       | Описание                                                       |
-| --------------- | -------------------------------------------------------------- |
-| 🌓 Тема         | Переключатель светлой/тёмной темы с сохранением в localStorage |
-| 📤 Загрузка     | Drag & Drop зона + клик для выбора файла                       |
-| 👁️ Предпросмотр | Отображение имени и размера выбранного файла                   |
-| 🎯 Select       | Анимированный выбор формата с кастомным дизайном               |
-| 🔄 Индикация    | Анимация загрузки при конвертации                              |
-| 📱 Адаптивность | Мобильная и десктопная версии                                  |
-| 🌐 Языки        | RU / EN / UZ с мгновенным переключением                        |
+| Component       | Description                                              |
+| --------------- | -------------------------------------------------------- |
+| 🌓 Theme        | Light/dark toggle saved in localStorage                  |
+| 📤 Upload       | Drag & drop zone, or click to pick a file                |
+| 👁️ Preview      | Shows the selected file's name and size                  |
+| 🎯 Select       | Animated, custom-styled output format picker             |
+| 🔄 Progress     | Loading animation during conversion                      |
+| 📱 Responsive   | Mobile and desktop layouts                               |
+| 🌐 Languages    | RU / EN / UZ with instant switching                      |
 
-### Конвертация
+### Conversion
 
-| Входной формат     | Выходные форматы                | Описание                                  |
+| Input format       | Output formats                  | Description                               |
 | ------------------ | ------------------------------- | ----------------------------------------- |
-| **PNG, JPG, JPEG** | PDF, PNG, JPEG, WebP, ICO, TIFF | Конвертация изображений                   |
-| **PDF**            | PNG, JPEG, DOCX                 | PDF в изображения или Word                |
-| **DOCX**           | PDF, PNG, JPEG                  | Word в PDF или изображения (кириллица ✅) |
+| **PNG, JPG, JPEG** | PDF, PNG, JPEG, WebP, ICO, TIFF | Image conversion                          |
+| **PDF**            | PNG, JPEG, DOCX                 | PDF to images or Word                     |
+| **DOCX**           | PDF, PNG, JPEG                  | Word to PDF or images (Cyrillic supported) |
 
-### Технические особенности
+### Technical details
 
-- ✅ Валидация загружаемых файлов (PNG, JPG, JPEG, PDF, DOCX)
-- ✅ Проверка размера файла (макс. 16 МБ)
-- ✅ Генерация уникальных имён для временных файлов
-- ✅ Автоматическая очистка временных файлов после конвертации
-- ✅ Правильные MIME-типы для скачивания
-- ✅ Корректная кодировка кириллических имён файлов (RFC 5987)
-- ✅ Обработка ошибок с понятными сообщениями (inline уведомления)
+- ✅ Validation of uploaded file types (PNG, JPG, JPEG, PDF, DOCX)
+- ✅ File size limit (16 MB max)
+- ✅ Unique names for temporary files
+- ✅ Automatic cleanup of temporary files after conversion
+- ✅ Correct MIME types for downloads
+- ✅ Correct encoding of Cyrillic file names (RFC 5987)
+- ✅ Clear inline error messages
 
 ---
 
-## 🛠️ Технологии
+## 🛠️ Tech stack
 
 ### Frontend
 
 ```
-├── HTML5 + CSS3 (CSS Variables, Animations, Gradients)
+├── HTML5 + CSS3 (CSS variables, animations, gradients)
 ├── Vanilla JavaScript (ES6+)
 ├── Google Fonts (Inter)
-└── SVG иконки
+└── SVG icons
 ```
 
 ### Backend
@@ -87,96 +85,96 @@
 ```
 ├── Python 3.8+
 ├── Flask 3.0
-├── Pillow >=10.0.0 (обработка изображений)
-├── PyMuPDF >=1.23.0 (PDF в изображения)
-├── python-docx >=1.0.0 (DOCX в PDF)
-├── reportlab >=4.0.0 (генерация PDF)
-├── pdf2docx >=0.5.8 (PDF в DOCX)
+├── Pillow >=10.0.0 (image processing)
+├── PyMuPDF >=1.23.0 (PDF to images)
+├── python-docx >=1.0.0 (DOCX to PDF)
+├── reportlab >=4.0.0 (PDF generation)
+├── pdf2docx >=0.5.8 (PDF to DOCX)
 └── Vercel Serverless (deployment)
 ```
 
 ---
 
-## 📁 Структура проекта
+## 📁 Project structure
 
 ```
-pngtopdf/
-├── app.py                      # Flask приложение (только routes)
-├── requirements.txt            # Зависимости
-├── vercel.json                 # Конфиг Vercel
-├── README.md                   # Документация
+Convertify/
+├── app.py                      # Flask app (routes only)
+├── requirements.txt            # Dependencies
+├── vercel.json                 # Vercel config
+├── README.md                   # Documentation
 ├── templates/
-│   ├── index.html              # Главная страница
-│   └── privacy.html            # Политика конфиденциальности
+│   ├── index.html              # Main page
+│   └── privacy.html            # Privacy policy
 ├── static/
 │   ├── css/
-│   │   ├── style.css           # Основные стили
-│   │   └── privacy.css         # Стили страницы privacy
+│   │   ├── style.css           # Main styles
+│   │   └── privacy.css         # Privacy page styles
 │   ├── js/
-│   │   └── app.js              # Клиентская логика
+│   │   └── app.js              # Client-side logic
 │   ├── fonts/                  # Favicon
-│   └── *.png/.ico              # Иконки
-├── services/                   # Бизнес-логика (модульная)
-│   ├── __init__.py             # Экспорты
-│   ├── config.py               # Константы и настройки
-│   ├── converter.py            # Единый интерфейс конвертации
-│   ├── image_converter.py      # Конвертация изображений
-│   ├── pdf_converter.py        # Конвертация PDF
-│   ├── docx_converter.py       # Конвертация DOCX
-│   ├── validators.py           # Валидация файлов
-│   ├── formats.py              # Управление форматами (+lru_cache)
-│   ├── font_manager.py         # Кэширование шрифтов
-│   ├── file_handler.py         # Обработка файлов
-│   └── response_builder.py     # HTTP ответы
+│   └── *.png/.ico              # Icons
+├── services/                   # Business logic (modular)
+│   ├── __init__.py             # Exports
+│   ├── config.py               # Constants and settings
+│   ├── converter.py            # Single conversion interface
+│   ├── image_converter.py      # Image conversion
+│   ├── pdf_converter.py        # PDF conversion
+│   ├── docx_converter.py       # DOCX conversion
+│   ├── validators.py           # File validation
+│   ├── formats.py              # Format registry (+lru_cache)
+│   ├── font_manager.py         # Font caching
+│   ├── file_handler.py         # File handling
+│   └── response_builder.py     # HTTP responses
 ├── fonts/
-│   └── Roboto-Regular.ttf      # Шрифт для кириллицы
-└── uploads/                    # Временные файлы (очищается)
+│   └── Roboto-Regular.ttf      # Font with Cyrillic support
+└── uploads/                    # Temporary files (cleaned up)
 ```
 
 ---
 
-## 🏃 Локальный запуск
+## 🏃 Running locally
 
-### Требования
+### Requirements
 
-- Python 3.8 или выше
+- Python 3.8 or later
 - pip
 
-### Установка
+### Setup
 
 ```bash
-# 1. Клонируйте репозиторий
-git clone <ваш-репозиторий>
-cd pngtopdf
+# 1. Clone the repository
+git clone https://github.com/Vuek0/Convertify.git
+cd Convertify
 
-# 2. Создайте виртуальное окружение
+# 2. Create a virtual environment
 python -m venv venv
 
-# 3. Активируйте окружение
+# 3. Activate it
 # Windows:
 venv\Scripts\activate
-# Linux/Mac:
+# Linux/macOS:
 source venv/bin/activate
 
-# 4. Установите зависимости
+# 4. Install dependencies
 pip install -r requirements.txt
 
-# 5. Запустите приложение
+# 5. Start the app
 python app.py
 ```
 
-### Использование
+### Usage
 
-Откройте в браузере: **http://localhost:5000**
+Open **http://localhost:5000** in your browser.
 
-1. Перетащите файл или кликните для выбора
-2. Выберите нужный формат вывода
-3. Нажмите «Конвертировать»
-4. Файл автоматически скачается
+1. Drag a file in or click to pick one
+2. Choose the output format
+3. Click "Convert"
+4. The file downloads automatically
 
 ---
 
-## 📊 Архитектура
+## 📊 Architecture
 
 ```
 ┌─────────────────────────────────────────────────────────┐
@@ -199,7 +197,7 @@ python app.py
 │  └─────────────────────────────────────────────────┘   │
 │                          │                              │
 │                  ┌───────────────┐                     │
-│                  │ font_manager  │ (кэш шрифтов)       │
+│                  │ font_manager  │ (font cache)        │
 │                  └───────────────┘                     │
 └─────────────────────────────────────────────────────────┘
                           │
@@ -214,25 +212,25 @@ python app.py
 
 ## 🤝 Contributing
 
-1. Fork репозиторий
-2. Создайте ветку (`git checkout -b feature/AmazingFeature`)
-3. Commit изменения (`git commit -m 'Add AmazingFeature'`)
-4. Push в ветку (`git push origin feature/AmazingFeature`)
-5. Откройте Pull Request
+1. Fork the repository
+2. Create a branch (`git checkout -b feature/AmazingFeature`)
+3. Commit your changes (`git commit -m 'Add AmazingFeature'`)
+4. Push the branch (`git push origin feature/AmazingFeature`)
+5. Open a pull request
 
 ---
 
-## 📬 Контакты
+## 📬 Contact
 
-- **GitHub Issues:** [Сообщить о проблеме](https://github.com/Vuek0/Convertify/issues)
-- **Privacy Policy:** [convertify.uz/privacy](https://convertify.uz/privacy)
+- **GitHub Issues:** [Report a problem](https://github.com/Vuek0/Convertify/issues)
+- **Privacy policy:** [convertify.uz/privacy](https://convertify.uz/privacy)
 
 ---
 
 <div align="center">
 
-**Convertify** — быстро, безопасно, с заботой о ваших файлах ❤️
+**Convertify**: fast, secure, and careful with your files ❤️
 
-[⬆️ Вернуться к началу](#-convertify)
+[⬆️ Back to top](#-convertify)
 
 </div>
